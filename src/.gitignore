@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.idea/
+*.nupkg
+.vscode/
+packages/
+.vs/
+node_modules/

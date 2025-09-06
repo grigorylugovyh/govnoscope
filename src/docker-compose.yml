@@ -1,0 +1,6 @@
+﻿services:
+  govnoscope.bot:
+    image: govnoscope.bot
+    build:
+      context: .
+      dockerfile: Govnoscope.Bot/Dockerfile
